@@ -1,5 +1,7 @@
 # RoundaboutDesigner
 
+https://github.com/user-attachments/assets/5ced4e12-07c6-4ec1-a2ef-42c1598f14a2
+
 An ArcGIS Pro add-in that screens every intersection in a U.S. city for roundabout conversion potential, ranks the candidates, recommends a roundabout type, estimates planning-level cost, and lets you refine the results by chatting with a Gemini-powered assistant.
 
 Built as the final project for GEOG 58 at Dartmouth College.
